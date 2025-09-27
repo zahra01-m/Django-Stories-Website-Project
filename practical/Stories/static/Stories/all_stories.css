@@ -1,0 +1,70 @@
+/* Container for all stories */
+ul {
+    list-style: none;
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+/* Each story card */
+ul li {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+/* Story link */
+ul li a {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    padding: 1.2rem;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* Hover effect */
+ul li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+/* Title */
+ul li a strong,
+ul li a h3 {
+    display: block;
+    font-size: 1.2rem;
+    color: #0d1b2a;
+    margin-bottom: 0.6rem;
+}
+
+/* Image placeholder */
+ul li a img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-bottom: 0.8rem;
+    display: block;
+}
+
+/* Metadata styling */
+ul li a .meta {
+    font-size: 0.85rem;
+    color: #555;
+    margin-top: 0.5rem;
+    display: block;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    ul {
+        grid-template-columns: 1fr;
+    }
+    ul li a {
+        font-size: 0.95rem;
+    }
+}

@@ -1,0 +1,74 @@
+/* Container */
+#tenting {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Title */
+#tenting h1 {
+    font-size: 2rem;
+    color: #0d1b2a;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+/* Author */
+#tenting h2 {
+    font-size: 1rem;
+    font-weight: normal;
+    color: #555;
+    margin-bottom: 0.3rem;
+    text-align: center;
+}
+
+/* Date */
+#tenting p:first-of-type {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+/* Image */
+#tenting img {
+    max-width: 100%;
+    border-radius: 12px;
+    margin: 1.5rem 0;
+    display: block;
+}
+
+/* Content */
+#tenting p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 1.2rem;
+    text-align: justify;
+}
+
+/* Slug or tags */
+#tenting p:last-of-type {
+    font-size: 0.9rem;
+    color: #00b4d8;
+    font-style: italic;
+    margin-top: 2rem;
+    text-align: right;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    #tenting {
+        padding: 1.5rem;
+        margin: 1rem;
+    }
+    #tenting h1 {
+        font-size: 1.6rem;
+    }
+    #tenting p {
+        font-size: 1rem;
+    }
+}

@@ -1,0 +1,21 @@
+{%extends "Stories/base.html"%}
+{%load static %}
+{%block title%}Home Page{%endblock%}
+{%block css_files%}
+  <link rel="stylesheet" href="{%static 'Stories/styles.css'%}">
+  <link rel="stylesheet" href="{%static 'Stories/index.css'%}">
+{%endblock%}
+{%block content%}
+  <div id="some-has">
+    <h1> My Latest Thoughts </h1>
+    <ul>
+      {%for post in stories%}
+      <li>
+     <a href="{%url 'detail_story' post.slug %}"> <h3>{{post.title}}</h3>
+      <img src="{{ post.image.url }}" alt="{{ post.title }}" style="width:200px; height:auto; border-radius:8px;">
+      <p>{{post.excerpts}}</p></a>
+      </li>
+      {%endfor%}
+    </ul>
+  </div>
+{%endblock%}

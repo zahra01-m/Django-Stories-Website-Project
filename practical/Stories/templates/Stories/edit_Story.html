@@ -1,0 +1,10 @@
+{%extends 'Stories/base.html'%}
+{%block title%}Edit Story{%endblock%}
+{%block content%}
+  <h2>Edit Story</h2>
+  <form method="POST" enctype="multipart/form-data">
+    {%csrf_token%}
+    {{form.as_p}}
+    <button>Save Changes</button>
+  </form>
+{%endblock%}

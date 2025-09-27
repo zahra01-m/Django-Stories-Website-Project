@@ -1,0 +1,27 @@
+{% extends "Stories/base.html" %}
+{% load static %}
+
+{% block title %}
+    {{ astory.title }}
+{% endblock %}
+
+{% block css_files %}
+    <link rel="stylesheet" href="{% static 'Stories/styles.css' %}">
+    <link rel="stylesheet" href="{% static 'Stories/detail_story.css' %}">
+{% endblock %}
+
+{% block content %}
+<div id="tenting">
+    <h1>{{ astory.title }}</h1>
+    <img src="{{ astory.image.url }}" alt="{{ astory.title }}">
+    <h2>{{ astory.author }}</h2>
+    <p>{{ astory.date_upload }}</p>
+    <p>{{ astory.content }}</p>
+</div>
+{%if astory.author.id == request.session.id%}
+<div class="story-actions"></div>
+    <a href="{%url 'edit-story' astory.id %}" class="btn-edit">Edit Story</a>
+    <a href="{%url 'delete-story' astory.id%}" class="btn-delete">Delete Story</a>
+</div>
+{%endif%}
+{% endblock %}

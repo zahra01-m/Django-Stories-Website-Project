@@ -1,0 +1,24 @@
+{%extends 'Stories/base.html'%}
+{%load static%}
+{%block title%}
+  Signup Page
+{%endblock%}
+{%block css_files%}
+  <link rel="stylesheet" href="{%static 'Stories/styles.css'%}">
+  <link rel="stylesheet" href="{%static 'Stories/signup.css'%}">
+{%endblock%}
+{%block content%}
+<section id="signingup">
+    <form method="POST" action="{%url 'new_user' %}">
+        {% csrf_token %}
+        {%for field in form%}
+        <div class="form-control {%if fields.errors%}errors{%endif%}">
+          {{field.label_tag}}
+          {{field}}
+          {{field.errors}}
+        </div>
+        {%endfor%}
+        <button>Signup</button>
+    </form>
+</section>
+{%endblock%}

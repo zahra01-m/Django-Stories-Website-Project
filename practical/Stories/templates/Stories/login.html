@@ -1,0 +1,32 @@
+{% extends 'Stories/base.html' %}
+{%load static %}
+{%block title%}
+     Login Page
+{%endblock%}
+{%block css_files%}
+    <link rel="stylesheet" href="{% static 'Stories/styles.css' %}">
+    <link rel="stylesheet" href="{% static 'Stories/signup.css' %}">
+{%endblock%}
+{%block content%}
+   <section id="signingup">
+    {%if error%}
+      <p class="error-message">{{ error }}</p>
+    {%endif%}
+    <form method="POST" action="{%url 'login' %}">
+        {% csrf_token %}
+        <div class="form-control">
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" required>
+        </div>
+        <div class="form-control">
+            <label for="password">Password</label>
+            <input type="password" name="password" id="password" required>
+        </div>
+        <button>Login</button>
+    </form>
+    <p styles="text-align:center; margin-top:10px;">
+        Don't have an account <a href="{%url 'new_user'%}">Signup Here</a>
+    </p>
+   </section> 
+
+{%endblock%}

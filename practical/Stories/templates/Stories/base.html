@@ -1,0 +1,35 @@
+{%load static%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        {%block title%}  {%endblock%}
+    </title>
+    {%block css_files%}
+       <link rel="stylesheet" href="{%static "Stories/styles.css"%}">
+    {%endblock%}
+</head>
+<body>
+    <header id="he1">
+        <div id="left">
+        <a href={%url 'home'%}>Home</a>
+        <img src="{%static 'Stories/images/website.png'%}" alt="webste image">
+        <a href="{%url 'all-stories'%}">All Stories</a>
+        </div>
+        <div id="right">
+            <a href="{%url 'new_user'%}">Sign Up</a>
+            <a href="{%url 'login'%}">Login</a>
+        </div>
+        </header>
+    <main id="needed">
+    {%block content%}
+    {%endblock%}
+    </main>
+    <footer id="bottom-one">
+        <h2>@All Right Reserved</h2>
+        <p>This Website is created by Zahra M</p>
+    </footer>
+</body>
+</html>

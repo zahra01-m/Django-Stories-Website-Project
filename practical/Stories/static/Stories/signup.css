@@ -1,0 +1,102 @@
+/* signup.css */
+
+/* Make page fill full height */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* full height */
+  margin: 0;
+}
+
+/* Content between header and footer */
+#signingup {
+  flex: 1; /* take remaining space */
+  display: flex;
+  justify-content: center; /* center horizontally */
+  align-items: center;     /* center vertically */
+  padding: 20px;
+}
+
+/* Signup form box */
+#signingup form {
+  width: 100%;
+  max-width: 450px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Form controls */
+.form-control {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-control label {
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.form-control input,
+.form-control select,
+.form-control textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-control input:focus,
+.form-control select:focus,
+.form-control textarea:focus {
+  border-color: #4CAF50;
+  box-shadow: 0 0 5px rgba(76,175,80,0.4);
+  outline: none;
+}
+
+/* Error handling */
+.form-control.errors input,
+.form-control.errors select,
+.form-control.errors textarea {
+  border-color: #e74c3c;
+}
+
+.form-control .errorlist {
+  color: #e74c3c;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+/* Button */
+button {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  width: 100%;
+}
+
+button:hover {
+  background: #45a049;
+}
+/* Error message styling */
+.error-message {
+    background-color: #ffe6e6;
+    border: 1px solid #ff4d4d;
+    color: #cc0000;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+

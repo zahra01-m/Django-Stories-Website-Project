@@ -1,0 +1,12 @@
+{%extends 'Stories/base.html' %}
+{%block title%}
+       Deelte Story
+{%endblock%}
+{%block content%}
+     <h2> Are you sure you want to delete "{{object.title}}"?</h2>
+     <form method="POST">
+        {%csrf_token%}
+        <button style="background:red; color:white;">Yes,Delete</button>
+        <a href="{%url 'detail_story' object.slug%}">Cancel</a>
+     </form>
+{%endblock%}

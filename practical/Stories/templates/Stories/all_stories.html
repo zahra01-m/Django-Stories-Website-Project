@@ -1,0 +1,24 @@
+{%extends "Stories/base.html"%}
+{%load static%}
+{%block title%}
+       All Stories
+{%endblock%}
+{%block css_files%}
+    <link rel="stylesheet" href="{%static "Stories/styles.css" %}">
+    <link rel="stylesheet" href="{%static "Stories/all_stories.css"%}">
+{%endblock%}
+{%block content%}
+<ul>
+  {%for astory in stories%}
+ <li>
+  <a href="{% url 'detail_story' astory.slug %}">
+    <h3>{{ astory.title }}</h3>
+    <img src="{{ astory.image.url }}" alt="{{ astory.title }}" width="150">
+    <p>{{ astory.excerpts }}</p>
+    <p class="meta">by {{ astory.author }} | uploaded on {{ astory.date_upload }}</p>
+  </a>
+</li>
+{%endfor%}
+</ul>
+
+{%endblock%}
